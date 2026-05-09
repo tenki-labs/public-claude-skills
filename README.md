@@ -13,7 +13,7 @@ In any Claude Code session:
 /plugin install tenki-public-skills
 ```
 
-That registers four slash commands: `/zk-llm-design`, `/ml-or-not`, `/design-ai-experiment`, `/bokmaal-proof`.
+That registers five slash commands: `/zk-llm-design`, `/ml-or-not`, `/design-ai-experiment`, `/bokmaal-proof`, `/reflect`.
 
 To update later:
 
@@ -29,12 +29,13 @@ To update later:
 | **ml-or-not** | `/ml-or-not <problem>` | Runs a 7-gate pre-check (rules, stability, data, volume, tolerance, drift, economics) and returns a defended verdict: yes / no / not yet. If no, proposes the cheaper alternative concretely. |
 | **design-ai-experiment** | `/design-ai-experiment <change>` | Turns a vague AI change into a pre-registered experiment with a falsifiable hypothesis, control condition, sample-size estimate, kill criterion, and a paste-ready pre-registration block. |
 | **bokmaal-proof** | `/bokmaal-proof <text>` | Six-pass Norwegian bokmål proofreading: anglicisms, sentence rhythm, register drift, pronoun and tone, Språkrådet recommendations, and særskriving. The pass most Norwegian language tools miss. |
+| **reflect** | `/reflect <decision, belief, action>` | Multi-method structured reflection: first principles, steelmanning, pre-mortem, inversion, stakeholder views, second-order thinking. Surfaces the tensions and lands on a position (HOLDS, CHANGES, or DEFERRED with a resolution path). |
 
 Click a skill name above for the full SKILL.md.
 
-[`/zk-llm-design`](plugins/tenki-public-skills/skills/zk-llm-design/SKILL.md) | [`/ml-or-not`](plugins/tenki-public-skills/skills/ml-or-not/SKILL.md) | [`/design-ai-experiment`](plugins/tenki-public-skills/skills/design-ai-experiment/SKILL.md) | [`/bokmaal-proof`](plugins/tenki-public-skills/skills/bokmaal-proof/SKILL.md)
+[`/zk-llm-design`](plugins/tenki-public-skills/skills/zk-llm-design/SKILL.md) | [`/ml-or-not`](plugins/tenki-public-skills/skills/ml-or-not/SKILL.md) | [`/design-ai-experiment`](plugins/tenki-public-skills/skills/design-ai-experiment/SKILL.md) | [`/bokmaal-proof`](plugins/tenki-public-skills/skills/bokmaal-proof/SKILL.md) | [`/reflect`](plugins/tenki-public-skills/skills/reflect/SKILL.md)
 
-## Why these four?
+## Why these five?
 
 Each one packages a discipline that gets skipped because doing it well takes 30 minutes of structured thinking that no one budgets for. The skills make the structured version cheaper than the unstructured version.
 
@@ -42,6 +43,7 @@ Each one packages a discipline that gets skipped because doing it well takes 30 
 - **`/ml-or-not`** stops teams from reaching for ML because it is the default. Most "ML problems" fail at gate 1 (rules a domain expert could write down) or gate 7 (lifetime cost exceeds lifetime value). The skill catches that before sprint planning.
 - **`/design-ai-experiment`** turns "let's try this and see" into a hypothesis, a control, a sample size, and a pre-committed kill criterion. Past-you with no sunk cost is wiser than future-you under deadline.
 - **`/bokmaal-proof`** is for Norwegian bokmål writers. LLMs and most language tools handle bokmål grammar fine, but they miss anglicisms, register drift, and særskriving. This skill catches what a Norwegian reader would notice.
+- **`/reflect`** stops "let me think about this" from producing one perspective dressed up as several. Runs structurally different methods (first principles, steelmanning, pre-mortem, stakeholder views) against the same input, then surfaces where they disagree. The disagreement is where the real insight lives.
 
 ## Repo structure
 
@@ -58,11 +60,13 @@ public-claude-skills/
         ml-or-not.md
         design-ai-experiment.md
         bokmaal-proof.md
+        reflect.md
       skills/
         zk-llm-design/SKILL.md
         ml-or-not/SKILL.md
         design-ai-experiment/SKILL.md
         bokmaal-proof/SKILL.md
+        reflect/SKILL.md
   LICENSE
   README.md
 ```

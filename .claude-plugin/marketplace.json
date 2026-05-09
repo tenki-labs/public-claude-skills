@@ -9,7 +9,7 @@
   "plugins": [
     {
       "name": "tenki-public-skills",
-      "description": "Four skills: /zk-llm-design (threat model and scheme selection for ZK + LLM systems), /ml-or-not (7-gate decision framework for whether ML is the right tool), /design-ai-experiment (pre-registered AI experiments with hypothesis, control, and kill criterion), /bokmaal-proof (Norwegian bokmål proofreading for register, anglicisms, and Språkrådet recommendations).",
+      "description": "Five skills: /zk-llm-design (threat model and scheme selection for ZK + LLM systems), /ml-or-not (7-gate decision framework for whether ML is the right tool), /design-ai-experiment (pre-registered AI experiments with hypothesis, control, and kill criterion), /bokmaal-proof (Norwegian bokmål proofreading for register, anglicisms, and Språkrådet recommendations), /reflect (multi-method structured reflection that surfaces tensions and lands on a position).",
       "author": {
         "name": "Einar Holt",
         "email": "einar.k.holt@gmail.com"
