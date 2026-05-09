@@ -1,0 +1,22 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "tenki-public-claude-skills",
+  "description": "Public Claude Code skills from tenki: zero-knowledge LLM design, ML decision-making, AI experiment pre-registration, and Norwegian bokmål proofreading.",
+  "owner": {
+    "name": "tenki",
+    "email": "einar.k.holt@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "tenki-public-skills",
+      "description": "Four skills: /zk-llm-design (threat model and scheme selection for ZK + LLM systems), /ml-or-not (7-gate decision framework for whether ML is the right tool), /design-ai-experiment (pre-registered AI experiments with hypothesis, control, and kill criterion), /bokmaal-proof (Norwegian bokmål proofreading for register, anglicisms, and Språkrådet recommendations).",
+      "author": {
+        "name": "Einar Holt",
+        "email": "einar.k.holt@gmail.com"
+      },
+      "category": "productivity",
+      "source": "./plugins/tenki-public-skills",
+      "homepage": "https://github.com/tenki-labs/public-claude-skills"
+    }
+  ]
+}

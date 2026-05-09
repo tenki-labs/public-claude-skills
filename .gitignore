@@ -1,0 +1,10 @@
+# OS / editors
+.DS_Store
+desktop.ini
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Claude Code session artifacts
+.claude/
